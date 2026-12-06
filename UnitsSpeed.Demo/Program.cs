@@ -4,6 +4,9 @@ using MarcusMedina.Units.Speed.Nautical;
 using MarcusMedina.Units.Speed.Scientific;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
+Console.WriteLine("MarcusMedina.Units.Speed: strongly typed speed unit conversion for .NET.");
+Console.WriteLine("This demo shows conversion across metric, US customary, nautical and scientific units.");
+Console.WriteLine();
 Divider("Units.Speed Demo – Speed conversion, made fluent");
 
 Divider("Metric & US");
